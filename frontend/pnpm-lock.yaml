@@ -256,8 +256,8 @@ importers:
         specifier: ^3.35.2
         version: 3.35.2(@tiptap/extension-table@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
       '@tiptap/extension-task-item':
-        specifier: ^3.35.2
-        version: 3.35.2(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
+        specifier: ^3.35.3
+        version: 3.35.3(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
       '@tiptap/extension-task-list':
         specifier: ^3.35.2
         version: 3.35.2(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
@@ -2677,10 +2677,10 @@ packages:
       '@tiptap/core': 3.35.2
       '@tiptap/pm': 3.35.2
 
-  '@tiptap/extension-task-item@3.35.2':
-    resolution: {integrity: sha512-QoQUBhtK9uhqLL9qIjly4ttksYntphlgOtdfx6Ls1m/fVsTyHAwnj1wO01/YTZBV9IxrpFtdjocX1zKNFD+sYQ==}
+  '@tiptap/extension-task-item@3.35.3':
+    resolution: {integrity: sha512-LxS1ZHQKyiAM3k2QXWKhMbN+qwfYLZ3HTfqXwhp2In7EmohFuRNNrce/+VcndJaGLCwAPQzLs4yX3PwN40EMrg==}
     peerDependencies:
-      '@tiptap/extension-list': 3.35.2
+      '@tiptap/extension-list': 3.35.3
 
   '@tiptap/extension-task-list@3.35.2':
     resolution: {integrity: sha512-+WqzE4qv+d1F26hcpQm1srIHwysgxG1/2jTvUT4Ho/e279LZEQOorynbcFf/cDHxDegMslVlU0BSG6+RFp1TYQ==}
@@ -9611,7 +9611,7 @@ snapshots:
       '@tiptap/core': 3.35.2(@tiptap/pm@3.35.2)
       '@tiptap/pm': 3.35.2
 
-  '@tiptap/extension-task-item@3.35.2(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))':
+  '@tiptap/extension-task-item@3.35.3(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))':
     dependencies:
       '@tiptap/extension-list': 3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
 

@@ -253,8 +253,8 @@ importers:
         specifier: ^3.35.2
         version: 3.35.2(@tiptap/extension-table@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
       '@tiptap/extension-table-row':
-        specifier: ^3.35.2
-        version: 3.35.2(@tiptap/extension-table@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
+        specifier: ^3.35.3
+        version: 3.35.3(@tiptap/extension-table@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
       '@tiptap/extension-task-item':
         specifier: ^3.35.3
         version: 3.35.3(@tiptap/extension-list@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))
@@ -2636,10 +2636,10 @@ packages:
     peerDependencies:
       '@tiptap/extension-table': 3.35.2
 
-  '@tiptap/extension-table-row@3.35.2':
-    resolution: {integrity: sha512-MahQv+T7bH/f4Y0Wdg2VOeAsCb3WHswoBfXU1PsaCQ8odoc2Gusv+NDwo2PlAzXbFXlbjgjUHsLs7WGiup5ScA==}
+  '@tiptap/extension-table-row@3.35.3':
+    resolution: {integrity: sha512-OFCekkQmuOTAg+0kdmEZ7XMeQjcawoRkTnaDRCXK4bCEkUJYZrO+UqH403tuuXhQ4U2j3Fg2spKCCewiqDbnXQ==}
     peerDependencies:
-      '@tiptap/extension-table': 3.35.2
+      '@tiptap/extension-table': 3.35.3
 
   '@tiptap/extension-table@3.35.3':
     resolution: {integrity: sha512-4egBl/+g5c3+QVNtH0r2X+U6WflDEEB/Or0FDs+48JXa4zwUi0wL+108y6gPHqYYZz5FyWop1Kg8NmaFOkC9qg==}
@@ -9529,7 +9529,7 @@ snapshots:
     dependencies:
       '@tiptap/extension-table': 3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
 
-  '@tiptap/extension-table-row@3.35.2(@tiptap/extension-table@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))':
+  '@tiptap/extension-table-row@3.35.3(@tiptap/extension-table@3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))':
     dependencies:
       '@tiptap/extension-table': 3.35.3(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
 

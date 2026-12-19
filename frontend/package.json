@@ -35,7 +35,7 @@
     "@nuxtjs/i18n": "10.8.0",
     "@pinia/nuxt": "^1.0.4",
     "@tiptap/core": "^3.35.3",
-    "@tiptap/extension-link": "^3.35.2",
+    "@tiptap/extension-link": "^3.35.3",
     "@tiptap/extension-subscript": "^3.35.3",
     "@tiptap/extension-superscript": "^3.35.3",
     "@tiptap/extension-table": "^3.35.3",

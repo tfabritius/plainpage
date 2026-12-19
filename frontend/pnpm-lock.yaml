@@ -238,8 +238,8 @@ importers:
         specifier: ^3.35.2
         version: 3.35.2(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
       '@tiptap/extension-subscript':
-        specifier: ^3.35.2
-        version: 3.35.2(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
+        specifier: ^3.35.3
+        version: 3.35.3(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
       '@tiptap/extension-superscript':
         specifier: ^3.35.2
         version: 3.35.2(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
@@ -2614,11 +2614,11 @@ packages:
     peerDependencies:
       '@tiptap/core': 3.27.1
 
-  '@tiptap/extension-subscript@3.35.2':
-    resolution: {integrity: sha512-7PZh/2WzuCWxHME1qjpnqWcVOMXIMi2W3VJbdsdxXkuJhQ8URb8VtZug/JgOswQZBlJlNrBAmlAOJSrc2oZWVA==}
+  '@tiptap/extension-subscript@3.35.3':
+    resolution: {integrity: sha512-C4Qkpq45Ri3RaYR9wBBwtgOy+bA2CoNjzJFVEd5yDYviUO2heOvLs8F0j/hoSi7XnD7mQYgorOl3qCarwiA5PQ==}
     peerDependencies:
-      '@tiptap/core': 3.35.2
-      '@tiptap/pm': 3.35.2
+      '@tiptap/core': 3.35.3
+      '@tiptap/pm': 3.35.3
 
   '@tiptap/extension-superscript@3.35.2':
     resolution: {integrity: sha512-ylBfEXzsnnrdmPxFe/kQ00JLw1eQwXxJpLg7gUH3mGXcXHJ9f0kmyHhManHG7cgD97LXuBNnfotkeRmYvlrdgg==}
@@ -9511,7 +9511,7 @@ snapshots:
     dependencies:
       '@tiptap/core': 3.35.3(@tiptap/pm@3.35.2)
 
-  '@tiptap/extension-subscript@3.35.2(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)':
+  '@tiptap/extension-subscript@3.35.3(@tiptap/core@3.35.3(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)':
     dependencies:
       '@tiptap/core': 3.35.3(@tiptap/pm@3.35.2)
       '@tiptap/pm': 3.35.2
